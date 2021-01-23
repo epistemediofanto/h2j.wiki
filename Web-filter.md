@@ -17,7 +17,13 @@ For example:
 
 the value of the tag input is bound to the "nome" property of the object anagrafica.
 
-## Invoke submit merhod
+## Invoke submit method
+
+if you need to execute an objecr method, you can use a action of one form, for example
+
+<j:form name="form" id="form" action="#{myobject.methodname('Maria', 'Anna')}" method="post">
+
+In this example after filter step 1, is invoked the method "methodname" of the object "myobject" and send two parameters "Maria" and "Anna".
 
 
 
