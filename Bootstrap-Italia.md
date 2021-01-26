@@ -7,5 +7,5 @@ Utilizzeremo come base di integrazione l'esempio riportato di bootstrap Italia c
 
 Inizieremo con lo scomporre la pagina per poi renderla interattiva con la parte server ed infine come riutilizzare i moduli/oggetti creati.
 
-Si veda predisposizione ambiente  per preparare preparare l'ambiente su cui andremo a lavorare.
+Si veda [[predisposizione ambiente|Ambiente di esempio BI]]  per preparare preparare l'ambiente su cui andremo a lavorare.
 
