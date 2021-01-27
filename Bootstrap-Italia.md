@@ -9,3 +9,6 @@ Inizieremo con lo scomporre la pagina per poi renderla interattiva con la parte 
 
 Si veda [[predisposizione ambiente|Ambiente di esempio BI]]  per preparare preparare l'ambiente su cui andremo a lavorare.
 
+## Modello
+
+Configurato l'ambiente sarà possibile visualizzare la pagina inde.html, la sua "riproposizione" ad oggetti è relativamente facile grazie al buon lavoro realizzato dagli autori.
