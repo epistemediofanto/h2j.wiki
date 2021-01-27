@@ -50,3 +50,10 @@ Correggere il path da ``<script src="/js/main.js"></script>`` in ``<script src="
 
 Avviare tomcat e testare la pagina.
 
+## da html ad XHTML
+
+prima di procedere è necessario far si che la pagina sia compliant con l'xhtml, vanno corretti tutti i tag che normalmente non vengono chiusi come meta, link, input e br
+
+bisogna correggere anche il riferimento all'interno del tag `svg` cambiando `xlink:href` semplicemente in `href`.
+
+
