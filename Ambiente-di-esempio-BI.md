@@ -16,7 +16,9 @@ Per l'esempio basato su [[bootstrap Italia|Bootstrap Italia]] utilizzaremo i seg
 7. editare la pagina index.html ed eseguire le seguenti modifiche:
 
 modificare il codice in fondo dalla pagina da:
-````<script>window.__PUBLIC_PATH__ = '/node_modules/bootstrap-italia/dist/fonts'</script>
+````
+<!-- window.__PUBLIC_PATH__ points to fonts folder location -->
+<script>window.__PUBLIC_PATH__ = '/node_modules/bootstrap-italia/dist/fonts'</script>
 
 <script src="/node_modules/jquery/dist/jquery.min.js"></script>
 <script src="/node_modules/popper.js/dist/umd/popper.min.js"></script>``
@@ -44,7 +46,7 @@ a:
 Sostituire tutte le occorrenze della stringa node_modules con ./node_modules
 Sostituire tutte le occorrenze della stringa href="/ con href="./
 
-Correggere il path in <script src="/js/main.js"></script> in <script src="./js/main.js"></script> 
+Correggere il path da ``<script src="/js/main.js"></script>`` in ``<script src="./js/main.js"></script>`` 
 
 Avviare tomcat e testare la pagina.
 
