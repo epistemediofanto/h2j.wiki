@@ -16,18 +16,17 @@ Per l'esempio basato su [[bootstrap Italia|Bootstrap Italia]] utilizzaremo i seg
 7. editare la pagina index.html ed eseguire le seguenti modifiche:
 
 modificare il codice in fondo dalla pagina da:
-
-<script>window.__PUBLIC_PATH__ = '/node_modules/bootstrap-italia/dist/fonts'</script>
+````<script>window.__PUBLIC_PATH__ = '/node_modules/bootstrap-italia/dist/fonts'</script>
 
 <script src="/node_modules/jquery/dist/jquery.min.js"></script>
-<script src="/node_modules/popper.js/dist/umd/popper.min.js"></script>
+<script src="/node_modules/popper.js/dist/umd/popper.min.js"></script>``
 <script src="/node_modules/bootstrap-italia/dist/js/bootstrap-italia.min.js"></script>
 
-<!-- alternatively, just use the bundled version of the library -->
+<!-- alternatively, just use the bundled version of the library -->``
 <!-- <script src="/node_modules/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>-->
-
+````
 a:
-
+````
 <!-- window.__PUBLIC_PATH__ points to fonts folder location -->
 <script>window.__PUBLIC_PATH__ = '/node_modules/bootstrap-italia/dist/fonts'</script>
 
@@ -41,7 +40,7 @@ a:
 
 <!-- App scripts -->
 <script src="/js/main.js"></script>
-
+````
 Sostituire tutte le occorrenze della stringa node_modules con ./node_modules
 Sostituire tutte le occorrenze della stringa href="/ con href="./
 
