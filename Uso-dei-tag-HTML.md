@@ -30,7 +30,7 @@ ecc...
 
 I tag per i quali vengono eseguite delle azioni particolari sono:
 
-<j:a>
+[[<j:a> | https://github.com/epistemediofanto/h2j/wiki/a-Tag]]
 
 <j:b>
 
