@@ -26,3 +26,20 @@ oppure
 
 ecc...
 
+# Custom tag
+
+I tag per i quali vengono eseguite delle azioni particolari sono:
+
+<j:a>
+
+<j:b>
+
+<j:form>
+
+<j:include>
+
+<j:includeif>
+
+<j:repeat>
+
+<j:select>
