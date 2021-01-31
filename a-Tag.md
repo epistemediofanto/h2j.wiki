@@ -14,3 +14,4 @@ Al momento di generare la pagina ove è riportato il codice, viene valutato objB
 
 Nella figura sottostante è illustrato uno schema di interazione client/server mediante l'utilizzo del tag a.
 
+![](https://raw.githubusercontent.com/epistemediofanto/h2j/main/src/site/imgs/docs/schema%20tag%20a.png)
