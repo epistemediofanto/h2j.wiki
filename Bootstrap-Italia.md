@@ -12,3 +12,7 @@ Si veda [[predisposizione ambiente|Ambiente di esempio BI]]  per preparare prepa
 ## Modello
 
 Configurato l'ambiente sarà possibile visualizzare la pagina inde.html, la sua "riproposizione" ad oggetti è relativamente facile grazie al buon lavoro realizzato dagli autori.
+
+Nell'immagine a seguire è riportato lo schema che utilizzeremo per costruire il nostro esempio.
+
+![](https://raw.githubusercontent.com/epistemediofanto/h2j/main/src/site/imgs/demo/index.jpg)
