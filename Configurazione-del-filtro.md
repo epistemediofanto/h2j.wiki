@@ -2,8 +2,8 @@
 Per configurare il filtro è necessario seguire i seguenti passi, di cui alcuni opzionali:
 1. configurare la libreria 
 2. (opzionale) specificare il tipo di file
-3. indicare il namspace nei nostri file di presentazione
-4. (opzionale9 configurare la cache
+3. indicare il namsepace nei nostri file di presentazione
+4. (opzionale) configurare la cache
 
 # 1. Libreria
 
