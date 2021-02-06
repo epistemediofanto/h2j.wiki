@@ -11,6 +11,12 @@ La configurazione del filtro è preimpostata per intercettare le pagine con este
 
 imposta come estensione i file *.xhtml, ATTENZIONE è possibile specificare una sola estensione e questa è case sensitive.
 
+# Namespace
+L'interpretazione dei tag all'interno della nostra pagina viene attivata se il tag appartiene al namespace "java.h2j.org", è quindi necessario specificare il namaspace, ad esempio:
+
+	<html lang="it" xmlns:j="http://java.h2j.org">
+	...
+
 # Cache dei file
 Per default la cache dei file è abilitata e così deve essere in ambiente di produzione. In sviluppo può far comodo disabilitare la cache per permettere le modifiche a caldo senza ri-deployare l'applicazione. Il parametro che controlla l'abilitazione della cache è `h2j.fileCache` a seguire l'esempio per disabilitare la cache:
 
