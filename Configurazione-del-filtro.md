@@ -5,6 +5,8 @@ Per configurare il filtro è necessario seguire i seguenti passi, di cui alcuni 
 3. indicare il namsepace nei nostri file di presentazione
 4. (opzionale) configurare la cache
 
+ATTENZIONE: Le pagine elaborate non sono pagine HTML ma XML per cui è importante che i tag siano correttamente aperti e chiusi.
+
 # 1. Libreria
 
 # 2. Tipo di file
