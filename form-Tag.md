@@ -8,7 +8,7 @@ La validità  di scope dell'oggetto ovviamente sarà data dallo scope specificat
 
 Un esempio di form è la seguente:
 
-	<j:form action="#{oggettoForm.submit('esform.xhtml', 'out.xhtml')}"
+	<j:form action="out.xhtml"
 		name="form" method="post" id="my_form">
 
 		<label for="oggettoForm.nome">Nome</label>
