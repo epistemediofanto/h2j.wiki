@@ -1,7 +1,7 @@
-Attualmente è possibile indicare come espressione l'invocazione di un metodo o la proprietà di un oggetto a patto di aver creato i getter e setter.
+
 Le espressioni devono essere racchiuse tra #{ e }, una espressione valida è ad esempio #{obj.method()}.
 
-Le espressioni vengono valutate solo nei tag html con namespace: "http://java.h2j.org" ed in questi solo gli attributi.
+Le espressioni, in linea generale, vengono valutate solo nei tag html con namespace: "http://java.h2j.org" ed in questi solo gli attributi.
 
 Esistono due diverse modalità di valutazione: valutazione pre-response e valutazione post-request esse vengono applicate a seconda dei tag.
 
