@@ -23,4 +23,4 @@ H2J is a simple web-filter which pre/post elaborate your html page.
 Pages html cannot contain javascript, the code must be included. 
 Use 
 
-' <script src="../myscript.js"></script>
+`<script src="../myscript.js"></script>`
