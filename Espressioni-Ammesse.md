@@ -25,4 +25,4 @@ Solo i tag `<j:a>`, `<j:form>`, <j:button> ammettono questo tipo di valutazione.
 
 La valutazione di questa espressione è ibrida, in parte avviene in pre-response dove vengono valutati solo i parametri della chiamata, se presenti, ed in parte in post-request dove viene eseguita la chiamata al metodo dell'oggetto.
 
-
+Vedi [[Valutazione dell'attributo]]
