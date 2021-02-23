@@ -30,4 +30,4 @@ Vedi [[Esempio 2 |https://github.com/epistemediofanto/h2j/tree/main/Web/src/main
 
 Vedi [[Esempio 3 |https://github.com/epistemediofanto/h2j/tree/main/Web/src/main/webapp/examples/form3]] submit di un oggetto dichiarato localmente nella pagina
 
-Vedi [[declare]]
+Vedi [[Tag declare]]
