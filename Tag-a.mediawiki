@@ -6,4 +6,5 @@ Il tag è del tutto equivalente al tag standard html, con la possibilità di spe
 
 Il link verrà calcolato "lato server", invocando il metodo della funzione "fun" dopo aver sottomesso la chiamata.
 
-La valutazione è ibrida, ovvero non tutti gli oggetti vengono valutati al momento della generazione della pagina, 
+Vedi [[Valutazione dell'attributo]]
+
