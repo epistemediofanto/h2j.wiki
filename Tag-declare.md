@@ -1,4 +1,4 @@
-<j:delcare var=nomevar bean=nomebean/>
+Uso: **<j:delcare var=nomevar bean=nomebean/>**
 
 Il tag declare permette di definire o dichiarare un oggetto, ad esempio:
 
