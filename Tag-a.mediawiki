@@ -8,3 +8,6 @@ Il link verrà calcolato "lato server", invocando il metodo della funzione "fun"
 
 Vedi [[Valutazione dell'attributo]]
 
+Vedi [[Esempio 1 |https://github.com/epistemediofanto/h2j/tree/main/Web/src/main/webapp/examples/a1]]
+
+Vedi [[Esempio 2 |https://github.com/epistemediofanto/h2j/tree/main/Web/src/main/webapp/examples/a2]]
