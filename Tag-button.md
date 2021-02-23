@@ -4,6 +4,8 @@ L'uso del tag è sostanzialmente utile solo se necessitiamo di sottomettere la f
 
 	<j:button formaction="#{oggettoForm.link}">Click</j:button>
 
+Vedi [[Uso dei tag HTML]]
+
 Vedi [[Valutazione dell'attributo]]
 
 Vedi [[Esempio 1 |https://github.com/epistemediofanto/h2j/tree/main/Web/src/main/webapp/examples/button1]]
