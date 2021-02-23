@@ -1,0 +1,9 @@
+# <j:a>
+
+Il tag è del tutto equivalente al tag standard html, con la possibilità di specificare come valore dell'attributo href, una pagina dinamica determinata dalla valutazione dell'attributo. Ad esempio andando a specificare come valore:
+
+`href="#{obj.fun(1)}"`
+
+Il link verrà calcolato "lato server", invocando il metodo della funzione "fun" dopo aver sottomesso la chiamata.
+
+La valutazione è ibrida, ovvero non tutti gli oggetti vengono valutati al momento della generazione della pagina, 
