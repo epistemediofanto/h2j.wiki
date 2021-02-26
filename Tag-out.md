@@ -26,3 +26,8 @@ Stampa la proprietà oggi, formattata come data gg/mm/aaaa attraverso il formatt
 
 
 
+Vedi [[Tag Input]]
+
+Vedi [[Valutazione dell'attributo]]
+
+Vedi [[Esempio 1 |https://github.com/epistemediofanto/h2j/tree/main/Web/src/main/webapp/examples/out]]
