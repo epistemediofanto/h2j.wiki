@@ -4,6 +4,8 @@ Il tag valuta l'espressione in `value` e ne restituisce il valore, se presenti g
 
 Gli attributi `format` e `shape` si sovrappongono nella funzione, `format` non fa altro che invocare il metodo di String.format con pattern il formato ricevuto prima di restituire l'output. In tutti quei casi non coperti dal pattern è possibile customizzare l'output mediante il valore dell'attributo `shape` che permette di associare una classe di formattazione customizzata.
 
+In generale non si ha la necessità di specificare l'attributo `shape` ma esso diviene fondamentale in caso di acquisizione del dato vedi 
+
 Esempi:
 
 	<j:out value="#{oggettoForm.cognome}" />
