@@ -1,3 +1,7 @@
+# getter/setter
+
+Attualmente per il getter di una proprietà booleana non è supportato in nome isNomeProprieta, ma il sistema si aspetta il metodo getNomeProprieta.
+
 # Javascript
 
 In linea generale non è consigliato inserire del codice javascript direttamente nella pagina in quanto questa DEVE rispettare il formato xhtml e quindi essere un xml valido, in javascript potrebbero essere presenti caratteri che violano questo principio.
