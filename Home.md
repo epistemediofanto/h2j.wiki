@@ -1,6 +1,6 @@
 # What is h2j?
 
-H2J is a Java-based web application framework intended to simplify development integration of web-based user interfaces.
+H2J is a Java based web application framework built to simplify the development of pure html based user interfaces.
 For use h2j you should have a basic understanding of Java programming language and web technologies HTML, CSS, AJAX, etc.
 H2J is a MVC web framework that simplifies the construction of User Interfaces (UI) for classic applications using reusable UI components in a page.
 
