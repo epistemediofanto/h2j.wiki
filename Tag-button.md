@@ -4,7 +4,7 @@ L'uso del tag è sostanzialmente utile solo se necessitiamo di sottomettere la f
 
 	<j:button formaction="#{oggettoForm.link}">Click</j:button>
 
-**In generale non va abinato al tag <j:from> **
+****In generale non va abinato al tag <j:from>****
 
 Vedi [[Uso dei tag HTML]]
 
