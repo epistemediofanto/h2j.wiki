@@ -1,6 +1,3 @@
-# getter/setter
-
-Attualmente per il getter di una proprietà booleana non è supportato in nome isNomeProprieta, ma il sistema si aspetta il metodo getNomeProprieta.
 
 # Javascript
 
