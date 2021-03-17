@@ -4,29 +4,29 @@ Gli attributi: `autofocus, checked, disabled, display, hidden, readonly, require
 
 	<input type="text" id="iname" name="iname" value="Sany" required>
 
-h2j aspettandosi un codice in xhtml non ammette tale scrittura, innanzi tutto il tag input non è chiuso e bisogna ricordarsi di chiuderlo, inoltre required non è un attributo valido, è anche vero che scrivere:
+h2j aspettandosi un codice in xhtml non ammette tale scrittura, innanzi tutto il tag input non è chiuso e bisogna ricordarsi di chiuderlo, inoltre required non è un attributo valido, ma è anche vero che scrivere:
 
 	<input type="text" id="iname" name="iname" value="Sany" required="true"/>
 
-è accettato come html e che il valore dell'attributo 'required' non ha alcun significato semantico.
+è accettato come html e che il valore dell'attributo 'required' viene ignorata.
 
-Nel caso in cui sia applicato il namespace java.h2j.org e nel caso sia presente una espressione come valore, allora se la valutazione di questa espressione restituisce `false` l'attributo per intero verrà rimosso in fase di generazione della pagina.
+Nel caso in cui sia applicato il namespace java.h2j.org viene valutato il 'valore' dell'attributo e se `false` l'attributo per intero verrà rimosso.
 
-In altre parole se la valutazione dell'attributo required del tag:
+In altre parole se la valutazione del valore dell'attributo required del tag:
 
 	<input type="text" id="iname" name="iname" value="Sany" required="#{oggetto.proprieta}"/>
 
-restituisce `false` l'attributo sarà rimosso e verrà renderizzato:
+restituisce `false` l'attributo sarà rimosso ottenendo:
 
 	<input type="text" id="iname" name="iname" value="Sany"/>
 
-se restituisce `true` verrà renderizzato:
+se, invece, restituisce `true` otterremo:
 
 	<input type="text" id="iname" name="iname" value="Sany" required="true"/>
 
-Ovvero l'attributo sarà applicato se e solo se il suo valore è diverso da `false`.
+Precisamente l'attributo sarà presente o meno, se e solo se il suo valore è diverso da `false`.
 
-**IMPORTANTE**: i tag e gli attributi e i valori devono essere sempre scritti in minuscolo!.
+**IMPORTANTE**: i tag e gli attributi e i valori devono essere sempre scritti in minuscolo!
 
 
 
