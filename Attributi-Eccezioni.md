@@ -8,7 +8,7 @@ h2j aspettandosi un codice in xhtml non ammette tale scrittura, innanzi tutto il
 
 	<input type="text" id="iname" name="iname" value="Sany" required="true"/>
 
-è accettato come html, ma è anche vero che il valore di 'required' non ha alcun significato semantico.
+è accettato come html e che il valore dell'attributo 'required' non ha alcun significato semantico.
 
 Nel caso in cui sia applicato il namespace java.h2j.org e nel caso sia presente una espressione come valore, allora se la valutazione di questa espressione restituisce `false` l'attributo per intero verrà rimosso in fase di generazione della pagina.
 
