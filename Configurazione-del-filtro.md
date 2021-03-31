@@ -12,7 +12,7 @@ ATTENZIONE: Le pagine elaborate non sono pagine HTML ma XML per cui è important
 
 # 2. Tipo di file
 
-La configurazione del filtro è preimpostata per intercettare le pagine con estensione h2j, ma è possibile variarla andando a specificare il valore del parametro `h2j.fileTypes` nel file descrittore di deployment `web.xml`, ad esempio:
+La configurazione del filtro è preimpostata per intercettare le pagine con estensione xhtml, ma è possibile variarla andando a specificare il valore del parametro `h2j.fileTypes` nel file descrittore di deployment `web.xml`, ad esempio:
 
 
 	<context-param>
